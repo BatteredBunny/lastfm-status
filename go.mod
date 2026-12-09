@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	astuart.co/goq v1.0.0
-	github.com/didip/tollbooth/v8 v8.0.1
+	github.com/didip/tollbooth/v8 v8.2.0
 	github.com/gin-gonic/gin v1.12.0
 )
 
