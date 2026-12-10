@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	astuart.co/goq v1.0.0
-	github.com/didip/tollbooth/v8 v8.2.0
+	github.com/didip/tollbooth/v8 v8.2.5
 	github.com/gin-gonic/gin v1.12.0
 )
 
@@ -40,5 +40,6 @@ require (
 	golang.org/x/net v0.61.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
