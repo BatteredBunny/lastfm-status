@@ -3,7 +3,7 @@ buildGoLatestModule {
   src = ./.;
 
   name = "lastfm-status";
-  vendorHash = "sha256-4+mlwx6z+4HT4aXO18BSwME4oNbUBIzD+s4cUvF7tMM=";
+  vendorHash = "sha256-5ZULWC+59hsqFaer5fMSJhCgcxETPR/gbEJj0GDE/Xw=";
 
   ldflags = [
     "-s"
